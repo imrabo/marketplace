@@ -9,7 +9,8 @@ export default defineConfig({
     // Remove this `apply` property to enable devtools for build as well
     apply: 'serve',
   },
-  base: '/marketplace/',
+  // GitHub Pages redirects to the configured custom domain, which serves at /
+  base: '/',
   plugins: [tailwindcss(), svelte()],
   resolve: { alias: { '$lib': path.resolve('./src/lib') } },
 });
